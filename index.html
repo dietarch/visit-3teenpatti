@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://teen3patti.com.pk/">
+    
+    <!-- Primary Meta Tags -->
+    <title>Visit 3teenpatti | Learn Teen Patti Card Game Rules & Tips</title>
+    <meta name="description" content="Learn how to play Teen Patti card game. Visit 3teenpatti for easy rules, strategies, and tips. Start playing this popular game with friends today!">
+    
+    <!-- Styles -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c2461 0%, #1e3799 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding-bottom: 40px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            animation: slideDown 0.8s ease-out;
+        }
+        
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0c2461;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: #0c2461;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: #0c2461;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #0c2461;
+            left: 0;
+            bottom: -5px;
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            margin: 40px auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            animation: fadeIn 1s ease-out;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #ff9a00, #ff5e00, #0c2461);
+        }
+        
+        .hero h1 {
+            color: #0c2461;
+            font-size: 42px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .highlight {
+            color: #ff5e00;
+            font-weight: 700;
+        }
+        
+        .intro-text {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        
+        /* Card Animation */
+        .card-animation {
+            display: flex;
+            justify-content: center;
+            margin: 40px 0;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .playing-card {
+            width: 100px;
+            height: 140px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 15px;
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+            transform-style: preserve-3d;
+            transition: transform 0.5s;
+        }
+        
+        .playing-card:hover {
+            transform: rotateY(10deg) rotateX(5deg) translateY(-10px);
+        }
+        
+        .playing-card:nth-child(1) {
+            animation-delay: 0s;
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+        }
+        
+        .playing-card:nth-child(2) {
+            animation-delay: 0.2s;
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+        }
+        
+        .playing-card:nth-child(3) {
+            animation-delay: 0.4s;
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .card-top, .card-bottom {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .card-top { color: #e74c3c; align-self: flex-start; }
+        .card-bottom { color: #e74c3c; align-self: flex-end; transform: rotate(180deg); }
+        
+        .card-middle {
+            font-size: 36px;
+            color: #0c2461;
+            align-self: center;
+        }
+        
+        /* Content Sections */
+        .content-section {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            margin: 30px auto;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            animation: fadeIn 1s ease-out;
+            animation-fill-mode: both;
+        }
+        
+        .content-section:nth-child(1) { animation-delay: 0.2s; }
+        .content-section:nth-child(2) { animation-delay: 0.4s; }
+        .content-section:nth-child(3) { animation-delay: 0.6s; }
+        
+        h2 {
+            color: #0c2461;
+            font-size: 32px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ff9a00;
+            display: inline-block;
+        }
+        
+        h3 {
+            color: #1e3799;
+            font-size: 24px;
+            margin: 25px 0 15px;
+        }
+        
+        p {
+            margin-bottom: 18px;
+            font-size: 17px;
+            color: #444;
+        }
+        
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 25px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #444;
+        }
+        
+        /* Keyword Links */
+        .keyword-link {
+            color: #ff5e00;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px dotted #ff9a00;
+            transition: all 0.3s;
+        }
+        
+        .keyword-link:hover {
+            color: #0c2461;
+            border-bottom-style: solid;
+        }
+        
+        /* Stats Box */
+        .stats-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-left: 5px solid #0c2461;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        @keyframes slideInLeft {
+            from { transform: translateX(-30px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .stats-box h4 {
+            color: #0c2461;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .stat-source {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            background: linear-gradient(135deg, #0c2461 0%, #1e3799 100%);
+            color: white;
+            padding: 50px 40px;
+            border-radius: 20px;
+            margin: 40px auto;
+            animation: fadeIn 1s ease-out;
+        }
+        
+        .cta-section h2 {
+            color: white;
+            border-bottom-color: #ff9a00;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(to right, #ff9a00, #ff5e00);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            margin-top: 25px;
+            box-shadow: 0 8px 20px rgba(255, 94, 0, 0.3);
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            animation: pulse 2s infinite;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(255, 94, 0, 0.4);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 15px;
+        }
+        
+        .footer-links {
+            margin-bottom: 20px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #ff9a00;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links a {
+                margin: 0 10px;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero, .content-section {
+                padding: 25px;
+            }
+            
+            .playing-card {
+                width: 80px;
+                height: 112px;
+            }
+            
+            h2 {
+                font-size: 28px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .playing-card {
+                width: 70px;
+                height: 98px;
+            }
+            
+            .card-middle {
+                font-size: 28px;
+            }
+            
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">TP</div>
+                    <span>Teen Patti</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#rules">Rules</a>
+                    <a href="#tips">Tips</a>
+                    <a href="#strategy">Strategy</a>
+                    <a href="#play">Play Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1><span class="highlight">Visit 3teenpatti</span>: Your Complete Guide to Teen Patti Card Game</h1>
+            <p class="intro-text">Have you heard about the exciting card game called Teen Patti? If you are new to card games, you might wonder how to start. The first step is to <a href="https://teen3patti.com.pk/" class="keyword-link" target="_blank">Visit 3teenpatti</a> websites or platforms to learn the basics. This game is very popular in many countries. It is a game of skill, luck, and fun. This article will help you understand Teen Patti. We will talk about its rules, how to play, and why it is so loved.</p>
+            
+            <!-- Card Animation -->
+            <div class="card-animation">
+                <div class="playing-card">
+                    <div class="card-top">A</div>
+                    <div class="card-middle">♠</div>
+                    <div class="card-bottom">A</div>
+                </div>
+                <div class="playing-card">
+                    <div class="card-top">K</div>
+                    <div class="card-middle">♥</div>
+                    <div class="card-bottom">K</div>
+                </div>
+                <div class="playing-card">
+                    <div class="card-top">Q</div>
+                    <div class="card-middle">♦</div>
+                    <div class="card-bottom">Q</div>
+                </div>
+            </div>
+            
+            <p>Teen Patti means "Three Cards" in Hindi. Each player gets three cards. The goal is to have the best three-card hand or to make others believe you do. To learn all the details, you should visit 3teenpatti communities or tutorial sites. They explain everything in a simple way.</p>
+        </section>
+
+        <!-- What is Teen Patti? -->
+        <section id="rules" class="content-section">
+            <h2>What is Teen Patti Card Game?</h2>
+            <p>Teen Patti is a simple card game from South Asia. It is very popular in India, Pakistan, and other countries. The game uses a standard 52-card deck without jokers. You can play with 3 to 6 players. The game is like poker but simpler. This makes it easy for new players to learn.</p>
+            
+            <p>People play Teen Patti during festivals like Diwali. It brings friends and family together. The game is about skill, luck, and reading other players. You need to know when to bet and when to fold. You also need to bluff sometimes. Bluffing means making others think you have good cards when you do not.</p>
+            
+            <h3>Basic Rules for New Players</h3>
+            <p>The rules are easy to follow. First, all players put a small bet into the pot. This is called the "boot amount." Then, the dealer gives three cards to each player. The cards are face down. Now, the game begins.</p>
+            
+            <p>Players take turns. On your turn, you have choices:</p>
+            <ul>
+                <li><strong>Play Blind:</strong> You do not look at your cards. You bet based on luck.</li>
+                <li><strong>Play Seen:</strong> You look at your cards. Then you decide your bet.</li>
+                <li><strong>Fold:</strong> You quit the round if your cards are not good.</li>
+            </ul>
+            
+            <p>The game continues until only two players are left. Then, they show their cards. The player with the higher-ranking hand wins all the money in the pot. The best hand is a trail (three same cards). The lowest is a high card.</p>
+        </section>
+
+        <!-- Hand Rankings -->
+        <section class="content-section">
+            <h2>Teen Patti Hand Rankings</h2>
+            <p>Knowing the hand rankings is very important. Here are the hands from best to worst:</p>
+            
+            <ol>
+                <li><strong>Trail (Three of a Kind):</strong> Three cards of the same rank. Example: Three Aces.</li>
+                <li><strong>Pure Sequence (Straight Flush):</strong> Three consecutive cards of the same suit. Example: 5, 6, 7 of hearts.</li>
+                <li><strong>Sequence (Straight):</strong> Three consecutive cards of different suits.</li>
+                <li><strong>Color (Flush):</strong> Three cards of the same suit, not in sequence.</li>
+                <li><strong>Pair (Two of a Kind):</strong> Two cards of the same rank.</li>
+                <li><strong>High Card:</strong> When you have none of the above, the highest card matters.</li>
+            </ol>
+            
+            <p>Remember, if you want to see all hand rankings with pictures, you should visit 3teenpatti guides online. They show examples which makes learning easier.</p>
+        </section>
+
+        <!-- Research and Statistics -->
+        <section class="content-section">
+            <h2>Research on Card Games and Social Benefits</h2>
+            <p>Games like Teen Patti are not just for fun. Research shows they are good for our minds and social life.</p>
+            
+            <div class="stats-box">
+                <h4>Card Games Improve Social Connection</h4>
+                <p>A study from the University of Oxford found that playing games with others can make us happier. It builds social bonds and creates positive feelings. When you play a game face-to-face, your brain releases chemicals that make you feel good and connected to others.</p>
+                
+                <p>A report by the Entertainment Software Association noted that over 70% of players say games help them connect with friends. This is true for card games too. Sitting around a table, talking, and playing cards is a strong social activity. It reduces feelings of being alone.</p>
+                
+                <p class="stat-source">Source: University of Oxford Study on Social Gaming (2019), Entertainment Software Association Report (2022)</p>
+            </div>
+            
+            <p>So, when you visit 3teenpatti platforms to learn, you are opening a door to more social fun. This research reminds us that games are a valuable part of human culture. They bring people together and create happy memories.</p>
+        </section>
+
+        <!-- Tips and Strategy -->
+        <section id="tips" class="content-section">
+            <h2>Teen Patti Tips and Strategy</h2>
+            <p>Here are some tips to help you play better:</p>
+            
+            <h3>Start Small</h3>
+            <p>When you begin, play with small bets. This helps you learn without losing much money. You can practice with friends or family first. Use fake money or very small change.</p>
+            
+            <h3>Learn to Bluff Wisely</h3>
+            <p>Bluffing is important in Teen Patti. But do not bluff too much. Good players will notice and call your bluff. Bluff only when it makes sense. Watch other players. See how they bet and react.</p>
+            
+            <h3>Watch Other Players</h3>
+            <p>Pay attention to how others play. Do they play blind often? Do they fold quickly? This information helps you make better decisions. If a player always plays blind, they might be risky. If a player folds often, they might have weak cards.</p>
+            
+            <h3>Manage Your Money</h3>
+            <p>Set a budget before you play. Decide how much money you are okay to lose. Never play with money you need for important things. If you lose your budget, stop playing. Do not try to win back your losses.</p>
+            
+            <p>If you want more advanced strategies, you can check out specialized resources like <a href="https://teen3patti-card-game.netlify.app/" class="keyword-link" target="_blank">Teen3patti</a> for detailed guides and tutorials.</p>
+        </section>
+
+        <!-- How to Play Online -->
+        <section id="play" class="content-section">
+            <h2>How to Play Teen Patti Online</h2>
+            <p>Online platforms make it easy to play Teen Patti anytime. Here is how to start:</p>
+            
+            <ol>
+                <li><strong>Find a Good Platform:</strong> Search for trusted Teen Patti websites or apps. Read reviews from other players. Make sure the platform is safe and fair.</li>
+                <li><strong>Create an Account:</strong> Sign up with your details. Most platforms need an email or phone number.</li>
+                <li><strong>Practice First:</strong> Many platforms have practice mode. Use fake money to learn the game. This helps you understand how to play without risk.</li>
+                <li><strong>Start Playing:</strong> Join a table with low bets. Play with real people. Remember your tips and strategies.</li>
+                <li><strong>Have Fun:</strong> Enjoy the game. Do not focus only on winning. The social part is important too.</li>
+            </ol>
+            
+            <p>To find good online places to play, you should visit 3teenpatti review sites. They tell you which apps are safe and fun. Remember to always play responsibly.</p>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Ready to Play Teen Patti?</h2>
+            <p style="Color:white;">Now you know the basics of Teen Patti. You understand the rules, hand rankings, and strategies. The next step is to practice and play. Remember to start small and have fun.</p>
+            
+            <p style="Color:white;">If you want to learn more, remember to visit 3teenpatti resources online. They have detailed guides and tips. You can also find online platforms to play with others.</p>
+            
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container">
+        <div class="footer-links">
+            <a href="#rules">Game Rules</a>
+            <a href="#tips">Playing Tips</a>
+            <a href="#strategy">Strategy Guide</a>
+            <a href="#play">Play Online</a>
+        </div>
+        <p>© 2026 Teen Patti.</p>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add animation to cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all content sections for animation
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(section);
+        });
+        
+        // Make cards interactive
+        document.querySelectorAll('.playing-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.style.transform = 'rotateY(180deg)';
+                
+                setTimeout(() => {
+                    this.style.transform = 'rotateY(0deg)';
+                }, 1000);
+            });
+        });
+        
+        console.log("Teen Patti Guide loaded successfully. Enjoy learning the game!");
+    </script>
+</body>
+</html>
